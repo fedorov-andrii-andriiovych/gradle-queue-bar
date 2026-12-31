@@ -1,0 +1,3 @@
+import BarUI
+
+runApp()
